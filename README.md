@@ -1,3 +1,11 @@
+Big Data Project: Sephora Reviews Sentiment Analysis
+Phân tích cảm xúc khách hàng dựa trên dữ liệu đánh giá sản phẩm Sephora sử dụng Apache Spark
+
+Xử lý dữ liệu lớn: Sử dụng Hadoop (HDFS) để lưu trữ và Spark (PySpark) để xử lý song song.
+Làm sạch dữ liệu tự động: Xây dựng quy trình Data Cleaning chuẩn hóa văn bản.
+Machine Learning Pipeline: So sánh hiệu quả giữa thuật toán Logistic Regression (Tối ưu hóa Recall để bắt lỗi) và Naive Bayes (Tối ưu hóa tốc độ).
+
+Ứng dụng thực tế: Triển khai module Demo cho phép người dùng nhập liệu và nhận dự đoán thời gian thực.
 link csv =https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews?select=reviews_0-250.csv
 
 *Khởi chạy hdfs 
