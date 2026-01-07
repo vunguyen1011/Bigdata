@@ -14,6 +14,8 @@ link csv =https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare
 
 *Đẩn file lên hdfs 
 hdfs dfs -put "local" /user/student/bigdata
+
+****
 hdfs dfs -mv /user/student/bigdata/reviews_0-250.csv 
 /user/student/bigdata/data.csv
 
@@ -29,8 +31,7 @@ Phân tích khám phá (EDA): Vẽ biểu đồ phân bố nhãn (Pie Chart), so
 4. pipeline.ipynb
 Xây dựng Pipeline hoàn chỉnh: Tokenizer -> Vectorizer -> Model. Huấn luyện 2 mô hình (Logistic & Naive Bayes), đánh giá Recall/Precision và lưu model (Save Model) xuống HDFS.
 
-5. demo.py
-Ứng dụng Console tương tác. Tải model đã lưu từ HDFS, tích hợp bộ xử lý tiền xử lý (Preprocessing) thời gian thực và so sánh kết quả dự đoán giữa 2 mô hình
-
+5. demo_app.py
+Sử dụng streamlit run demo_app.py
 
 

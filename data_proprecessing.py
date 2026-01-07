@@ -18,10 +18,7 @@ output_path = "hdfs://localhost:9000/user/student/bigdata/processed_data_final"
 print(f">>> Đang đọc dữ liệu từ: {input_path}")
 
 try:
-    # ==========================================================
-    # 1. ĐỌC DỮ LIỆU (BẮT BUỘC PHẢI DÙNG CODE NÀY ĐỂ KHÔNG LỖI)
-    # ==========================================================
-    # Thêm quote, escape, multiLine để sửa lỗi trôi cột do dấu phẩy/xuống dòng
+   
     df = spark.read.csv(input_path, header=True, inferSchema=True, 
                         quote='"', escape='"', multiLine=True)
     
